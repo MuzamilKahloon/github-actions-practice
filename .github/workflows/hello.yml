@@ -1,4 +1,4 @@
-name: My First Workflow
+name: Checkout Practice
 
 on: push
 
@@ -7,11 +7,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Step 1
-        run: echo "Starting workflow"
+      - name: Download Repository
+        uses: actions/checkout@v4
 
-      - name: Step 2
-        run: date
-
-      - name: Step 3
-        run: echo "Workflow completed"
+      - name: Read My File
+        run: cat message.txt
